@@ -13,12 +13,12 @@ Open `http://127.0.0.1:3000`.
 
 | Module | Demonstrated issue | Severity |
 | --- | --- | --- |
-| Injection | Invariant fixture response; no SQLi scanner signal | Info |
+| Injection | Synthetic SQL error response to active-scan payloads | Critical |
 | Browser attacks | Reflected XSS | High |
 | Auth & access control | IDOR / BOLA | Critical |
 | Config & architecture | Debug configuration disclosure | High |
 | Encryption | Base64 used as “encryption” | High |
 | Business logic | Client-controlled price | High |
-| File handling | Safe fixture response (`DEMO_ENV=local`) | Info |
+| File handling | Synthetic passwd fixture for traversal payloads | Critical |
 
 Do not expose this application to a network or reuse its insecure patterns in production.
