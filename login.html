@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng nhập - Local Demo Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Local Demo Shop</a>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="products.html">Sản phẩm</a>
+      <a href="cart.html">Giỏ hàng</a>
+      <a href="login.html">Đăng nhập</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Đăng nhập</h1>
+    <!-- Intentional ZAP passive-scan seed: SHA-1 of the demo username "admin". -->
+    <p class="notice" data-demo-user-hash="d033e22ae348aeb5660fc2140aec35850c4da997">Demo account identifier is exposed for the local security lab.</p>
+    <form action="index.html" method="get">
+      <label for="username">Tên đăng nhập</label>
+      <input id="username" name="username" type="text" placeholder="Nhập tên đăng nhập" required />
+      <label for="password">Mật khẩu</label>
+      <input id="password" name="password" type="password" placeholder="Nhập mật khẩu" required />
+      <button class="btn" type="submit">Đăng nhập</button>
+    </form>
+  </main>
+  <footer>&copy; 2026 Local Demo Shop</footer>
+</body>
+</html>

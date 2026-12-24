@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VulnShop Lab | Local security demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="brand-mark">VS</span><strong>VulnShop Lab</strong><span class="local-only">LOCALHOST ONLY</span></div>
+    <p>Security demonstration environment · synthetic data only</p>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">DEMO DASHBOARD</p><h1>7 module kiểm thử bảo mật</h1><p>Ứng dụng mẫu có chủ đích không an toàn để trình diễn cho khách hàng. Không triển khai ra Internet, không sử dụng dữ liệu thật.</p></div>
+      <div class="score"><span>Issues seeded</span><strong>7</strong><small>3 Critical · 4 High</small></div>
+    </section>
+    <section class="notice"><strong>Phạm vi an toàn:</strong> server chỉ bind <code>127.0.0.1</code>; “secrets”, hóa đơn và file tải xuống đều là dữ liệu giả lập.</section>
+    <nav id="module-nav" class="module-nav" aria-label="Danh sách module"></nav>
+    <section id="module-panel" class="panel" aria-live="polite"></section>
+    <footer class="notice">
+      <strong>Trang con demo:</strong>
+      <a href="/products.html">Sản phẩm</a> ·
+      <a href="/cart.html">Giỏ hàng</a> ·
+      <a href="/login.html">Đăng nhập</a> ·
+      <a href="/about.html">Giới thiệu</a> ·
+      <a href="/contact.html">Liên hệ</a>
+      · <a href="/api/browser/preview?message=spider-seed">Browser preview test endpoint</a>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
