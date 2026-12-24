@@ -33,4 +33,4 @@ const server=http.createServer(async(req,res)=>{
   return send(res,404,{error:'Unknown demo API'});
 });
 const port=Number(process.env.PORT||3000);
-server.listen(port,'127.0.0.1',()=>console.log(`VulnShop Lab: http://127.0.0.1:${port} (localhost only)`));
+server.listen(port,'0.0.0.0',()=>console.log(`VulnShop Lab: http://0.0.0.0:${port}`));
