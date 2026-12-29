@@ -1,40 +1,223 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VulnShop Lab | Local security demo</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KeyCraft Gear — Phụ kiện công nghệ tối giản</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div><span class="brand-mark">VS</span><strong>VulnShop Lab</strong><span class="local-only">LOCALHOST ONLY</span></div>
-    <p>Security demonstration environment · synthetic data only</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">KC</span>
+        <span>KeyCraft Gear</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a class="active" href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-pill" href="cart.html">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">1</span>
+        </a>
+        <a class="btn btn-sm" href="login.html">Đăng nhập</a>
+      </div>
+    </div>
   </header>
+
   <main>
-    <section class="hero">
-      <div><p class="eyebrow">DEMO DASHBOARD</p><h1>7 module kiểm thử bảo mật</h1><p>Ứng dụng mẫu có chủ đích không an toàn để trình diễn cho khách hàng. Không triển khai ra Internet, không sử dụng dữ liệu thật.</p></div>
-      <div class="score"><span>Issues seeded</span><strong>7</strong><small>3 Critical · 4 High</small></div>
+    <section class="hero-shop">
+      <div>
+        <span class="hero-tag">Bộ sưu tập 2026 · Chính hãng</span>
+        <h1>Nâng tầm góc làm việc với gear tối giản &amp; bền bỉ</h1>
+        <p>Bàn phím cơ nhôm CNC, chuột siêu nhẹ 58g và tai nghe studio — tuyển chọn kỹ cho lập trình viên và nhà thiết kế.</p>
+        <div class="hero-actions">
+          <a class="btn" href="products.html">Mua sắm ngay</a>
+          <a class="btn btn-outline" href="/api/files/download?path=documents%2Fcatalog.txt">Tải bảng giá Catalog</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <svg viewBox="0 0 320 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="18" y="28" width="284" height="94" rx="14" fill="#0F172A" stroke="#60A5FA" stroke-width="2" />
+          <rect x="34" y="44" width="24" height="18" rx="4" fill="#3B82F6" />
+          <rect x="64" y="44" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="94" y="44" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="124" y="44" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="154" y="44" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="184" y="44" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="214" y="44" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="244" y="44" width="42" height="18" rx="4" fill="#334155" />
+          <rect x="34" y="68" width="36" height="18" rx="4" fill="#1E293B" />
+          <rect x="76" y="68" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="106" y="68" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="136" y="68" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="166" y="68" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="196" y="68" width="24" height="18" rx="4" fill="#1E293B" />
+          <rect x="226" y="68" width="60" height="18" rx="4" fill="#2563EB" />
+          <rect x="34" y="92" width="48" height="16" rx="4" fill="#334155" />
+          <rect x="88" y="92" width="132" height="16" rx="4" fill="#475569" />
+          <rect x="226" y="92" width="60" height="16" rx="4" fill="#334155" />
+        </svg>
+        <div class="hero-stats">
+          <div><strong>24 tháng</strong><span>Bảo hành 1 đổi 1</span></div>
+          <div><strong>2 giờ</strong><span>Giao nhanh nội thành</span></div>
+          <div><strong>4.9 / 5</strong><span>2.400+ đánh giá</span></div>
+        </div>
+      </div>
     </section>
-    <section class="notice"><strong>Phạm vi an toàn:</strong> server chỉ bind <code>127.0.0.1</code>; “secrets”, hóa đơn và file tải xuống đều là dữ liệu giả lập.</section>
-    <section class="notice">
-      <strong>Spider seeds:</strong>
-      <a href="/api/injection/search?term=keyboard">Product search API</a> ·
-      <a href="/api/files/download?path=documents%2Fcatalog.txt">Download API</a> ·
-      <a href="/api/admin/users">Admin API</a>
+
+    <section class="trust-strip" aria-label="Cam kết dịch vụ">
+      <div class="trust-item">
+        <div class="trust-icon">01</div>
+        <div><strong>Chính hãng 100%</strong><span>Tem bảo hành điện tử</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">02</div>
+        <div><strong>Miễn phí vận chuyển</strong><span>Đơn hàng từ 500.000đ</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">03</div>
+        <div><strong>Đổi trả 30 ngày</strong><span>Hoàn tiền nhanh chóng</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">04</div>
+        <div><strong>Hỗ trợ kỹ thuật</strong><span>Tư vấn chọn switch miễn phí</span></div>
+      </div>
     </section>
-    <nav id="module-nav" class="module-nav" aria-label="Danh sách module"></nav>
-    <section id="module-panel" class="panel" aria-live="polite"></section>
-    <footer class="notice">
-      <strong>Trang con demo:</strong>
-      <a href="/products.html">Sản phẩm</a> ·
-      <a href="/cart.html">Giỏ hàng</a> ·
-      <a href="/login.html">Đăng nhập</a> ·
-      <a href="/about.html">Giới thiệu</a> ·
-      <a href="/contact.html">Liên hệ</a>
-      · <a href="/api/browser/preview?message=spider-seed">Browser preview test endpoint</a>
-    </footer>
+
+    <section aria-labelledby="featured-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-heading">Sản phẩm nổi bật</h2>
+          <p>Những mẫu phụ kiện bán chạy nhất tháng này tại KeyCraft Gear.</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="products.html">Xem tất cả</a>
+      </div>
+
+      <div class="grid">
+        <article class="card product-card">
+          <div class="product-thumb">
+            <span class="stock-badge">Còn hàng</span>
+            <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="10" y="22" width="160" height="66" rx="10" fill="#1E293B" />
+              <rect x="20" y="34" width="18" height="12" rx="3" fill="#3B82F6" />
+              <rect x="43" y="34" width="18" height="12" rx="3" fill="#475569" />
+              <rect x="66" y="34" width="18" height="12" rx="3" fill="#475569" />
+              <rect x="89" y="34" width="18" height="12" rx="3" fill="#475569" />
+              <rect x="112" y="34" width="18" height="12" rx="3" fill="#475569" />
+              <rect x="135" y="34" width="25" height="12" rx="3" fill="#64748B" />
+              <rect x="20" y="51" width="140" height="11" rx="3" fill="#334155" />
+              <rect x="46" y="67" width="88" height="11" rx="3" fill="#60A5FA" />
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Bàn phím cơ</span>
+            <h3>Bàn phím cơ K1</h3>
+            <p>Layout 75% nhỏ gọn, khung nhôm CNC chắc chắn, switch tuyến tính êm ái, kết nối USB-C &amp; Bluetooth.</p>
+            <div class="product-footer">
+              <span class="price">1.200.000đ</span>
+              <a class="btn btn-sm" href="product-1.html">Chi tiết</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-thumb">
+            <span class="stock-badge">Bán chạy</span>
+            <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="58" y="14" width="64" height="82" rx="32" fill="#0F172A" />
+              <line x1="90" y1="14" x2="90" y2="50" stroke="#475569" stroke-width="2" />
+              <rect x="85" y="28" width="10" height="18" rx="5" fill="#3B82F6" />
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Chuột không dây</span>
+            <h3>Chuột không dây M2</h3>
+            <p>Trọng lượng siêu nhẹ 58g, cảm biến quang học chính xác, kết nối 2.4GHz ổn định và pin 60 giờ.</p>
+            <div class="product-footer">
+              <span class="price">650.000đ</span>
+              <a class="btn btn-sm" href="product-2.html">Chi tiết</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-thumb">
+            <span class="stock-badge">Mới về</span>
+            <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M46 60C46 35.7 65.7 16 90 16C114.3 16 134 35.7 134 60" stroke="#1E293B" stroke-width="10" stroke-linecap="round" />
+              <rect x="34" y="54" width="22" height="38" rx="11" fill="#2563EB" />
+              <rect x="124" y="54" width="22" height="38" rx="11" fill="#2563EB" />
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Âm thanh</span>
+            <h3>Tai nghe chụp tai H3</h3>
+            <p>Màng loa 40mm cho âm thanh trung thực, đệm tai memory foam êm ái và micro khử ồn tích hợp.</p>
+            <div class="product-footer">
+              <span class="price">1.850.000đ</span>
+              <a class="btn btn-sm" href="product-3.html">Chi tiết</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <details class="lab-drawer">
+      <summary>
+        <span>Công cụ kiểm thử nhanh (7 Module Demo Lab)</span>
+        <span style="color: var(--muted); font-size: 0.84rem; font-weight: 500;">Nhấn để mở / thu gọn</span>
+      </summary>
+      <div class="lab-drawer-body">
+        <nav id="module-nav" class="module-nav" aria-label="Danh sách module"></nav>
+        <section id="module-panel" class="panel" aria-live="polite"></section>
+      </div>
+    </details>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="brand" href="index.html" style="color: #fff; margin-bottom: 10px;">
+          <span class="brand-mark">KC</span>
+          <span>KeyCraft Gear</span>
+        </a>
+        <p style="margin: 8px 0 0; font-size: 0.88rem; color: #94a3b8; max-width: 340px;">
+          Cửa hàng phụ kiện bàn làm việc &amp; thiết bị công nghệ tối giản dành cho lập trình viên.
+        </p>
+      </div>
+      <div>
+        <h4>Khám phá</h4>
+        <div class="footer-links">
+          <a href="/products.html">Tất cả sản phẩm</a>
+          <a href="/cart.html">Giỏ hàng của bạn</a>
+          <a href="/login.html">Tài khoản &amp; Đăng nhập</a>
+          <a href="/about.html">Về KeyCraft Gear</a>
+          <a href="/contact.html">Liên hệ hỗ trợ</a>
+        </div>
+      </div>
+      <div>
+        <h4>Tiện ích &amp; Tài nguyên</h4>
+        <div class="footer-links">
+          <a href="/api/injection/search?term=keyboard">Tìm kiếm nhanh: Bàn phím</a>
+          <a href="/api/files/download?path=documents%2Fcatalog.txt">Tải bảng giá Catalog (TXT)</a>
+          <a href="/api/browser/preview?message=spider-seed">Xem trước đánh giá sản phẩm</a>
+          <a href="/api/config/error">Kiểm tra trạng thái hệ thống</a>
+          <a href="/products.html?sessionid=demo_session_12345">Phiên xem nhanh</a>
+          <a href="/api/admin/users">Cổng quản trị nội bộ</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 KeyCraft Gear. All rights reserved.</span>
+      <span>Hotline: 1900 2026 · support@keycraft.local</span>
+    </div>
+  </footer>
+
   <script src="app.js"></script>
 </body>
 </html>

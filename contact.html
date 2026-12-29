@@ -3,31 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Liên hệ - Local Demo Shop</title>
+  <title>Liên hệ — KeyCraft Gear</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">Local Demo Shop</a>
-    <nav>
-      <a href="index.html">Trang chủ</a>
-      <a href="products.html">Sản phẩm</a>
-      <a href="cart.html">Giỏ hàng</a>
-      <a href="login.html">Đăng nhập</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">KC</span>
+        <span>KeyCraft Gear</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a class="active" href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-pill" href="cart.html">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">1</span>
+        </a>
+        <a class="btn btn-sm" href="login.html">Đăng nhập</a>
+      </div>
+    </div>
   </header>
+
   <main>
-    <h1>Liên hệ</h1>
-    <form action="index.html" method="get">
-      <label for="name">Họ tên</label>
-      <input id="name" name="name" type="text" placeholder="Nhập họ tên" required />
-      <label for="message">Nội dung</label>
-      <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung liên hệ"></textarea>
-      <button class="btn" type="submit">Gửi liên hệ</button>
-    </form>
+    <div class="card form-card">
+      <span class="product-cat">Hỗ trợ khách hàng</span>
+      <h1 class="page-title" style="margin-top: 4px;">Liên hệ với chúng tôi</h1>
+      <p class="page-subtitle">Cần tư vấn chọn switch hay kiểm tra bảo hành? Gửi lời nhắn ngay bên dưới.</p>
+
+      <form action="/contact.html" method="post">
+        <label for="name">Họ tên</label>
+        <input id="name" name="name" type="text" placeholder="Nhập họ tên của bạn" required />
+
+        <label for="message">Nội dung</label>
+        <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung cần hỗ trợ"></textarea>
+
+        <button class="btn" type="submit" style="width: 100%; margin-top: 20px;">Gửi liên hệ</button>
+      </form>
+    </div>
   </main>
-  <footer>&copy; 2026 Local Demo Shop</footer>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>&copy; 2026 KeyCraft Gear. All rights reserved.</span>
+      <a href="index.html">Quay lại trang chủ</a>
+    </div>
+  </footer>
 </body>
 </html>

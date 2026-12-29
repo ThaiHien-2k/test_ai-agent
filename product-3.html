@@ -3,27 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tai nghe chụp tai H3 - Local Demo Shop</title>
+  <title>Tai nghe chụp tai H3 — KeyCraft Gear</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">Local Demo Shop</a>
-    <nav>
-      <a href="index.html">Trang chủ</a>
-      <a href="products.html">Sản phẩm</a>
-      <a href="cart.html">Giỏ hàng</a>
-      <a href="login.html">Đăng nhập</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">KC</span>
+        <span>KeyCraft Gear</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a class="active" href="products.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-pill" href="cart.html">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">1</span>
+        </a>
+        <a class="btn btn-sm" href="login.html">Đăng nhập</a>
+      </div>
+    </div>
   </header>
+
   <main>
-    <h1>Tai nghe chụp tai H3</h1>
-    <p class="price">1.850.000đ</p>
-    <p>Màng loa 40mm cho âm thanh chi tiết, micro khử ồn tích hợp.</p>
-    <a class="btn" href="cart.html">Đến giỏ hàng</a>
+    <div class="breadcrumb">
+      <a href="index.html">Trang chủ</a><span>/</span>
+      <a href="products.html">Sản phẩm</a><span>/</span>
+      <span>Tai nghe chụp tai H3</span>
+    </div>
+
+    <div class="detail-layout">
+      <div class="detail-gallery">
+        <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M46 60C46 35.7 65.7 16 90 16C114.3 16 134 35.7 134 60" stroke="#1E293B" stroke-width="10" stroke-linecap="round" />
+          <rect x="34" y="54" width="22" height="38" rx="11" fill="#2563EB" />
+          <rect x="124" y="54" width="22" height="38" rx="11" fill="#2563EB" />
+        </svg>
+      </div>
+
+      <div class="detail-info">
+        <span class="product-cat">Âm thanh · Mã HD-H3</span>
+        <h1>Tai nghe chụp tai H3</h1>
+        <p class="detail-price">1.850.000đ</p>
+        <p style="color: var(--muted);">Màng loa 40mm cho âm thanh trung thực, đệm tai memory foam đeo êm cả ngày và micro khử ồn tích hợp cho cuộc họp rõ nét.</p>
+
+        <ul class="spec-list">
+          <li><strong>Driver:</strong> Màng loa 40mm Neodymium</li>
+          <li><strong>Micro:</strong> Khử ồn môi trường tích hợp</li>
+          <li><strong>Đệm tai:</strong> Memory foam bọc da protein mềm</li>
+          <li><strong>Kết nối:</strong> Bluetooth 5.3 &amp; Jack 3.5mm</li>
+        </ul>
+
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a class="btn" href="cart.html">Thêm vào giỏ hàng</a>
+          <a class="btn btn-outline" href="products.html">Xem sản phẩm khác</a>
+        </div>
+      </div>
+    </div>
   </main>
-  <footer>&copy; 2026 Local Demo Shop</footer>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>&copy; 2026 KeyCraft Gear. All rights reserved.</span>
+      <a href="products.html">Quay lại danh sách sản phẩm</a>
+    </div>
+  </footer>
 </body>
 </html>

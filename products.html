@@ -3,44 +3,114 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sản phẩm - Local Demo Shop</title>
+  <title>Sản phẩm — KeyCraft Gear</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">Local Demo Shop</a>
-    <nav>
-      <a href="index.html">Trang chủ</a>
-      <a href="products.html">Sản phẩm</a>
-      <a href="cart.html">Giỏ hàng</a>
-      <a href="login.html">Đăng nhập</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-    </nav>
-  </header>
-  <main>
-    <h1>Danh sách sản phẩm</h1>
-    <div class="grid">
-      <div class="card">
-        <h2>Bàn phím cơ K1</h2>
-        <p>Layout 75%, switch tuyến tính êm ái.</p>
-        <p class="price">1.200.000đ</p>
-        <a class="btn" href="product-1.html">Chi tiết</a>
-      </div>
-      <div class="card">
-        <h2>Chuột không dây M2</h2>
-        <p>Cảm biến quang học chính xác, pin 60 giờ.</p>
-        <p class="price">650.000đ</p>
-        <a class="btn" href="product-2.html">Chi tiết</a>
-      </div>
-      <div class="card">
-        <h2>Tai nghe chụp tai H3</h2>
-        <p>Âm thanh trung thực, đệm tai mềm.</p>
-        <p class="price">1.850.000đ</p>
-        <a class="btn" href="product-3.html">Chi tiết</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">KC</span>
+        <span>KeyCraft Gear</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a class="active" href="products.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-pill" href="cart.html">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">1</span>
+        </a>
+        <a class="btn btn-sm" href="login.html">Đăng nhập</a>
       </div>
     </div>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <div>
+        <h1 class="page-title">Danh sách sản phẩm</h1>
+        <p class="page-subtitle">Toàn bộ phụ kiện chính hãng đang có sẵn tại kho KeyCraft Gear.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card product-card">
+        <div class="product-thumb">
+          <span class="stock-badge">Còn hàng</span>
+          <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="10" y="22" width="160" height="66" rx="10" fill="#1E293B" />
+            <rect x="20" y="34" width="18" height="12" rx="3" fill="#3B82F6" />
+            <rect x="43" y="34" width="18" height="12" rx="3" fill="#475569" />
+            <rect x="66" y="34" width="18" height="12" rx="3" fill="#475569" />
+            <rect x="89" y="34" width="18" height="12" rx="3" fill="#475569" />
+            <rect x="112" y="34" width="18" height="12" rx="3" fill="#475569" />
+            <rect x="135" y="34" width="25" height="12" rx="3" fill="#64748B" />
+            <rect x="20" y="51" width="140" height="11" rx="3" fill="#334155" />
+            <rect x="46" y="67" width="88" height="11" rx="3" fill="#60A5FA" />
+          </svg>
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Bàn phím cơ</span>
+          <h2>Bàn phím cơ K1</h2>
+          <p>Layout 75%, switch tuyến tính êm ái, khung nhôm nguyên khối bền bỉ.</p>
+          <div class="product-footer">
+            <span class="price">1.200.000đ</span>
+            <a class="btn btn-sm" href="product-1.html">Chi tiết</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product-card">
+        <div class="product-thumb">
+          <span class="stock-badge">Bán chạy</span>
+          <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="58" y="14" width="64" height="82" rx="32" fill="#0F172A" />
+            <line x1="90" y1="14" x2="90" y2="50" stroke="#475569" stroke-width="2" />
+            <rect x="85" y="28" width="10" height="18" rx="5" fill="#3B82F6" />
+          </svg>
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Chuột không dây</span>
+          <h2>Chuột không dây M2</h2>
+          <p>Cảm biến quang học chính xác, trọng lượng nhẹ 58g, thời lượng pin 60 giờ.</p>
+          <div class="product-footer">
+            <span class="price">650.000đ</span>
+            <a class="btn btn-sm" href="product-2.html">Chi tiết</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product-card">
+        <div class="product-thumb">
+          <span class="stock-badge">Mới về</span>
+          <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M46 60C46 35.7 65.7 16 90 16C114.3 16 134 35.7 134 60" stroke="#1E293B" stroke-width="10" stroke-linecap="round" />
+            <rect x="34" y="54" width="22" height="38" rx="11" fill="#2563EB" />
+            <rect x="124" y="54" width="22" height="38" rx="11" fill="#2563EB" />
+          </svg>
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Âm thanh</span>
+          <h2>Tai nghe chụp tai H3</h2>
+          <p>Âm thanh trung thực, đệm tai mềm, micro khử ồn rõ nét cho họp trực tuyến.</p>
+          <div class="product-footer">
+            <span class="price">1.850.000đ</span>
+            <a class="btn btn-sm" href="product-3.html">Chi tiết</a>
+          </div>
+        </div>
+      </article>
+    </div>
   </main>
-  <footer>&copy; 2026 Local Demo Shop</footer>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>&copy; 2026 KeyCraft Gear. All rights reserved.</span>
+      <a href="index.html">Quay lại trang chủ</a>
+    </div>
+  </footer>
 </body>
 </html>

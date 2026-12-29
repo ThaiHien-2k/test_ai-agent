@@ -3,27 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chuột không dây M2 - Local Demo Shop</title>
+  <title>Chuột không dây M2 — KeyCraft Gear</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">Local Demo Shop</a>
-    <nav>
-      <a href="index.html">Trang chủ</a>
-      <a href="products.html">Sản phẩm</a>
-      <a href="cart.html">Giỏ hàng</a>
-      <a href="login.html">Đăng nhập</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">KC</span>
+        <span>KeyCraft Gear</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a class="active" href="products.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-pill" href="cart.html">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">1</span>
+        </a>
+        <a class="btn btn-sm" href="login.html">Đăng nhập</a>
+      </div>
+    </div>
   </header>
+
   <main>
-    <h1>Chuột không dây M2</h1>
-    <p class="price">650.000đ</p>
-    <p>Trọng lượng nhẹ 58g, kết nối 2.4GHz ổn định, thời lượng pin lên tới 60 giờ.</p>
-    <a class="btn" href="cart.html">Đến giỏ hàng</a>
+    <div class="breadcrumb">
+      <a href="index.html">Trang chủ</a><span>/</span>
+      <a href="products.html">Sản phẩm</a><span>/</span>
+      <span>Chuột không dây M2</span>
+    </div>
+
+    <div class="detail-layout">
+      <div class="detail-gallery">
+        <svg viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="58" y="14" width="64" height="82" rx="32" fill="#0F172A" />
+          <line x1="90" y1="14" x2="90" y2="50" stroke="#475569" stroke-width="2" />
+          <rect x="85" y="28" width="10" height="18" rx="5" fill="#3B82F6" />
+        </svg>
+      </div>
+
+      <div class="detail-info">
+        <span class="product-cat">Chuột không dây · Mã MS-M2</span>
+        <h1>Chuột không dây M2</h1>
+        <p class="detail-price">650.000đ</p>
+        <p style="color: var(--muted);">Trọng lượng siêu nhẹ 58g, kết nối 2.4GHz độ trễ thấp ổn định, cảm biến quang học chính xác và thời lượng pin lên tới 60 giờ.</p>
+
+        <ul class="spec-list">
+          <li><strong>Trọng lượng:</strong> 58g công thái học</li>
+          <li><strong>Cảm biến:</strong> Quang học 16.000 DPI</li>
+          <li><strong>Kết nối:</strong> Receiver 2.4GHz &amp; cáp sạc USB-C</li>
+          <li><strong>Thời lượng pin:</strong> Lên tới 60 giờ liên tục</li>
+        </ul>
+
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a class="btn" href="cart.html">Thêm vào giỏ hàng</a>
+          <a class="btn btn-outline" href="products.html">Xem sản phẩm khác</a>
+        </div>
+      </div>
+    </div>
   </main>
-  <footer>&copy; 2026 Local Demo Shop</footer>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>&copy; 2026 KeyCraft Gear. All rights reserved.</span>
+      <a href="products.html">Quay lại danh sách sản phẩm</a>
+    </div>
+  </footer>
 </body>
 </html>

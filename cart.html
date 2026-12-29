@@ -3,28 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Giỏ hàng - Local Demo Shop</title>
+  <title>Giỏ hàng — KeyCraft Gear</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">Local Demo Shop</a>
-    <nav>
-      <a href="index.html">Trang chủ</a>
-      <a href="products.html">Sản phẩm</a>
-      <a href="cart.html">Giỏ hàng</a>
-      <a href="login.html">Đăng nhập</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">KC</span>
+        <span>KeyCraft Gear</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-pill" href="cart.html" style="border-color: var(--primary); color: var(--primary);">
+          <span>Giỏ hàng</span>
+          <span class="cart-count">1</span>
+        </a>
+        <a class="btn btn-sm" href="login.html">Đăng nhập</a>
+      </div>
+    </div>
   </header>
+
   <main>
-    <h1>Giỏ hàng của bạn</h1>
-    <div class="card">
-      <p>Bàn phím cơ K1 x 1 — <strong>1.200.000đ</strong></p>
-      <a class="btn" href="products.html">Tiếp tục mua sắm</a>
+    <div class="section-head">
+      <div>
+        <h1 class="page-title">Giỏ hàng của bạn</h1>
+        <p class="page-subtitle">Kiểm tra lại sản phẩm trước khi tiến hành thanh toán.</p>
+      </div>
+    </div>
+
+    <div class="cart-layout">
+      <div class="card">
+        <div class="cart-item">
+          <div>
+            <span class="product-cat">Bàn phím cơ</span>
+            <h3 style="margin: 2px 0 4px;">Bàn phím cơ K1</h3>
+            <span style="color: var(--muted); font-size: 0.88rem;">Phân loại: Switch Linear · Số lượng: 1</span>
+          </div>
+          <strong class="price">1.200.000đ</strong>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin: 0 0 16px;">Tóm tắt đơn hàng</h3>
+        <div class="summary-row"><span>Tạm tính</span><span>1.200.000đ</span></div>
+        <div class="summary-row"><span>Phí vận chuyển</span><span style="color: var(--success); font-weight: 600;">Miễn phí</span></div>
+        <div class="summary-total"><span>Tổng cộng</span><span>1.200.000đ</span></div>
+        <div style="display: grid; gap: 10px;">
+          <a class="btn" href="products.html">Tiếp tục mua sắm</a>
+          <a class="btn btn-outline" href="login.html">Đăng nhập để thanh toán</a>
+        </div>
+      </aside>
     </div>
   </main>
-  <footer>&copy; 2026 Local Demo Shop</footer>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>&copy; 2026 KeyCraft Gear. All rights reserved.</span>
+      <a href="index.html">Quay lại trang chủ</a>
+    </div>
+  </footer>
 </body>
 </html>
