@@ -19,5 +19,7 @@ function select(module){
   panel.innerHTML=`<div class="panel-head"><div><p class="eyebrow">MODULE · ${module.id.toUpperCase()}</p><h2>${module.title}</h2><p>${module.desc}</p></div><span class="badge severity ${level}">${module.severity}</span></div><div class="columns"><div class="lab"><h3>Interactive test</h3>${module.fields}<button class="action" id="run">Run test</button><pre class="result" id="output">Chọn Run test để gọi API local.</pre></div><div><h3>Intentional finding</h3><div class="finding"><strong>${module.finding}</strong><br>Designed for a controlled local demonstration only.</div><div class="tip">Gợi ý demo: mở DevTools → Network để cho khách xem request/response và mức độ ảnh hưởng.</div></div></div>${module.extra||''}`;
   document.querySelector('#run').onclick=async()=>{try{output(await module.run());}catch(e){output({error:e.message});}};
 }
-modules.forEach(m=>{const button=document.createElement('button');button.dataset.id=m.id;button.innerHTML=`<b>${m.title}</b><span class="badge ${m.severity.toLowerCase()}">${m.severity}</span>`;button.onclick=()=>select(m);nav.append(button);});
-select(modules[0]);
+if (nav && panel) {
+  modules.forEach(m=>{const button=document.createElement('button');button.dataset.id=m.id;button.innerHTML=`<b>${m.title}</b><span class="badge ${m.severity.toLowerCase()}">${m.severity}</span>`;button.onclick=()=>select(m);nav.append(button);});
+  select(modules[0]);
+}
